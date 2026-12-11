@@ -13,10 +13,3 @@ set -e
 
 # Modify default IP
 sed -i 's/192.168.1.1/192.168.100.1/g' package/base-files/files/bin/config_generate
-
-# Replace the release feed's OpenClash with the latest upstream version
-git clone --depth=1 --filter=blob:none --sparse https://github.com/vernesong/OpenClash.git /tmp/OpenClash
-git -C /tmp/OpenClash sparse-checkout set luci-app-openclash
-
-rm -rf feeds/luci/applications/luci-app-openclash
-mv /tmp/OpenClash/luci-app-openclash feeds/luci/applications/luci-app-openclash

@@ -231,7 +231,7 @@ jobs:
       run: |
         set -o pipefail
         gh release list --repo "$GITHUB_REPOSITORY" --limit 100 --json tagName,createdAt \
-          --jq 'sort_by(.createdAt) | reverse | .[3:][] | .tagName' |
+          --jq 'sort_by(.createdAt) | reverse | .[5:][] | .tagName' |
         while IFS= read -r tag_name; do
           [ -n "$tag_name" ] || continue
           echo "Deleting old release and tag: $tag_name"
