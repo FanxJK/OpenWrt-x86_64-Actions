@@ -1,8 +1,8 @@
 本次更新
 ========
-- 新增 Tailscale, 如需使用请勾选 禁用 MagicDNS 避免 DNS 被接管，否则会导致 .lan 无法查询
+- 新增 Tailscale, 如需使用请勾选: 禁用 MagicDNS, 避免 DNS 被接管，否则会导致 .lan 无法查询
 - 修复 UU 加速器不能同时加速两台设备的问题
-- 修复 UU 加速器在某些条件下抢答 DNS　的问题
+- 修复 UU 加速器在某些条件下抢答 DNS 的问题
 - UU 加速器使用 procd 动态发布防火墙规则, 如使用过旧版本 UU, 可在 防火墙 - 通信规则 里删除三条 Allow-uugamebooster 规则
 - 同步更新上游软件版本
 
