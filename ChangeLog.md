@@ -1,3 +1,6 @@
+# 2026-12-14
+- 将 `FakeHTTP` 和 `FakeSIP` 整合成 `FakeFlow`
+
 # 2026-11-16
 - 新增 `luci-app-tailscale-community`
 
