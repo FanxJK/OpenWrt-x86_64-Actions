@@ -2,6 +2,7 @@
 ========
 - !!! 修复 uhttpd /ubus 未授权远程代码执行漏洞（GHSA-788h-w5m4-j5xv）!!!
 
+- 更新 ImmortalWrt 到 25.12.3
 - 新增 Tailscale，如需使用请勾选「禁用 MagicDNS」，避免 DNS 被接管导致 .lan 域名无法解析
 - 将 FakeHTTP 和 FakeSIP 整合为 FakeFlow
 - 修复 UU 加速器无法同时加速两台设备的问题
@@ -16,7 +17,6 @@
 - 接入软件源，提供自定义软件包安装与更新
 - 提升 UPnP 健壮性
 - 修复某些情况下 OTA 更新配置继承不完整的问题
-- 更新 ImmortalWrt 到 25.12.2
 - 将 OTA 更新移动至系统分栏
 
 设置建议
