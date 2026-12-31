@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+palette=$(uci -q get vantage_theme.appearance.palette || :)
+colors=$(uci -q get vantage_theme.appearance.colors || :)
+[ -z "$palette" ] || [ "$palette" = vantage ] || exit 0
+[ -z "$colors" ] || [ "$colors" = - ] || exit 0
+uci -q get vantage_theme.appearance >/dev/null || uci -q set vantage_theme.appearance=appearance
+uci -q set vantage_theme.appearance.palette=nord
+uci -q commit vantage_theme
